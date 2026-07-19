@@ -1,0 +1,224 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h8m-8 6h16" />
+                    </svg>
+                </div>
+                <ul tabindex="-1"
+                    class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                    <li><a>Item 1</a></li>
+                    <li>
+                        <a>Parent</a>
+                        <ul class="p-2">
+                            <li><a>Submenu 1</a></li>
+                            <li><a>Submenu 2</a></li>
+                        </ul>
+                    </li>
+                    <li><a>Item 3</a></li>
+                </ul>
+            </div>
+            <a class="btn btn-ghost text-xl">daisyUI</a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a>Item 1</a></li>
+                <li>
+                    <details>
+                        <summary>Parent</summary>
+                        <ul class="p-2 bg-base-100 w-40 z-1">
+                            <li><a>Submenu 1</a></li>
+                            <li><a>Submenu 2</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a>Item 3</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <a class="btn">Button</a>
+        </div>
+    </div>
+
+    <!-- banner section -->
+    <div class="carousel w-full">
+        <div id="slide1" class="carousel-item relative w-full">
+            <img src="https://img.daisyui.com/images/stock/photo-1625726411847-8cbb60cc71e6.webp" class="w-full" />
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                <a href="#slide4" class="btn btn-circle">❮</a>
+                <a href="#slide2" class="btn btn-circle">❯</a>
+            </div>
+        </div>
+        <div id="slide2" class="carousel-item relative w-full">
+            <img src="https://img.daisyui.com/images/stock/photo-1609621838510-5ad474b7d25d.webp" class="w-full" />
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                <a href="#slide1" class="btn btn-circle">❮</a>
+                <a href="#slide3" class="btn btn-circle">❯</a>
+            </div>
+        </div>
+        <div id="slide3" class="carousel-item relative w-full">
+            <img src="https://img.daisyui.com/images/stock/photo-1414694762283-acccc27bca85.webp" class="w-full" />
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                <a href="#slide2" class="btn btn-circle">❮</a>
+                <a href="#slide4" class="btn btn-circle">❯</a>
+            </div>
+        </div>
+        <div id="slide4" class="carousel-item relative w-full">
+            <img src="https://img.daisyui.com/images/stock/photo-1665553365602-b2fb8e5d1707.webp" class="w-full" />
+            <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                <a href="#slide3" class="btn btn-circle">❮</a>
+                <a href="#slide1" class="btn btn-circle">❯</a>
+            </div>
+        </div>
+    </div>
+
+    <h1 class="title ">Lorem ipsum dolor
+        sit.</h1>
+
+    <p class="text-center text-blue-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita doloremque
+        commodi natus
+        corporis quae illo ab
+        placeat modi obcaecati quidem.</p>
+
+    <div class="grid grid-cols-3 justify-items-center my-5">
+        <div class="card bg-base-100 w-96 shadow-sm">
+            <figure>
+                <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Card Title</h2>
+                <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                <div class="card-actions justify-end">
+                    <button class="btn btn-primary">Buy Now</button>
+                </div>
+            </div>
+        </div>
+        <div class="card bg-base-100 w-96 shadow-sm">
+            <figure>
+                <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Card Title</h2>
+                <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                <div class="card-actions justify-end">
+                    <button class="btn btn-primary">Buy Now</button>
+                </div>
+            </div>
+        </div>
+        <div class="card bg-base-100 w-96 shadow-sm">
+            <figure>
+                <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Card Title</h2>
+                <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                <div class="card-actions justify-end">
+                    <button class="btn btn-primary">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h1 class="title">Lorem ipsum dolor sit.</h1>
+
+    <div class="overflow-x-auto rounded-box border border-base-content/5 bg-base-100">
+        <table class="table">
+            <!-- head -->
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Name</th>
+                    <th>Job</th>
+                    <th>Favorite Color</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- row 1 -->
+                <tr>
+                    <th>1</th>
+                    <td>Cy Ganderton</td>
+                    <td>Quality Control Specialist</td>
+                    <td>Blue</td>
+                </tr>
+                <!-- row 2 -->
+                <tr>
+                    <th>2</th>
+                    <td>Hart Hagerty</td>
+                    <td>Desktop Support Technician</td>
+                    <td>Purple</td>
+                </tr>
+                <!-- row 3 -->
+                <tr>
+                    <th>3</th>
+                    <td>Brice Swyre</td>
+                    <td>Tax Accountant</td>
+                    <td>Red</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h1 class="title">Lorem ipsum dolor
+        sit.</h1>
+
+    <p class="text-blue-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium laborum hic facilis
+        dolore eligendi
+        recusandae quasi molestias quos, deleniti sunt quia unde maiores adipisci animi dicta placeat similique.
+        Repudiandae, ullam. Voluptas exercitationem ea error natus deserunt! Dicta eius pariatur tempore alias
+        cupiditate ipsa incidunt eos ullam repudiandae sit aut, hic repellendus architecto tenetur perspiciatis ipsam
+        beatae quaerat vel velit odit officia dolore. Animi odit error, possimus voluptatum dicta ullam molestias in
+        facilis, cumque repellendus eveniet unde earum quisquam facere. Doloremque quibusdam distinctio, aliquam
+        quisquam odio quod ullam sit sequi! Doloribus corrupti quas quo impedit pariatur? Accusamus modi nisi iste aut
+        nesciunt doloribus, reiciendis non placeat sint, rem, enim ullam quos in voluptas quas quidem amet! Architecto
+        dolores vitae nobis harum molestias? Unde id, nihil autem non atque ad nemo, laboriosam pariatur vitae debitis
+        exercitationem? Obcaecati accusamus minus repellendus exercitationem provident possimus temporibus iusto nemo
+        ullam dolor, ipsam praesentium perspiciatis minima officiis veniam veritatis odio! Quis consequuntur eaque
+        corrupti quo laudantium dolorem quaerat dignissimos vel fugiat, a, placeat nihil pariatur sint quam
+        exercitationem voluptatum necessitatibus inventore impedit animi vitae delectus. Delectus voluptates nemo quae
+        optio dicta iste pariatur velit ipsam quo, architecto quidem excepturi totam dignissimos eos id consectetur ea
+        repellat alias aut veniam a dolorum. Obcaecati, laudantium adipisci et, unde veritatis nam optio natus ut
+        dolorum dignissimos, possimus ipsa nulla? Voluptatibus vitae libero eos corrupti, perferendis, neque saepe
+        expedita magnam qui molestiae illum, aperiam nobis et tempore recusandae! Quidem voluptates tempore eum repellat
+        adipisci reiciendis officiis perspiciatis, numquam et debitis! Incidunt voluptatem dolores quibusdam optio!
+        Perferendis, id voluptatibus ipsa saepe eos, ex cumque atque ullam, porro quasi quidem. Minima qui ad voluptates
+        dignissimos nihil molestias quasi ipsam, quo laborum autem ipsum iusto inventore consectetur at eius ratione
+        magnam blanditiis fugiat sint quod quae. Distinctio deleniti maxime praesentium expedita reiciendis enim
+        corporis ducimus consectetur molestiae vel unde autem culpa minus, dignissimos quasi veritatis libero, id quos
+        suscipit similique eius? Ratione distinctio quo neque odio natus! Adipisci perferendis, animi doloremque magni
+        velit magnam, excepturi sed ut culpa hic sint, maiores cupiditate dolor repellat! Perspiciatis ipsam unde non
+        nobis id rerum quod. Corrupti ex corporis harum? Eum architecto ex, earum aut tempore ipsa voluptatem, officiis
+        corporis alias reiciendis eius et nobis officia harum natus? Repellendus dicta possimus minus voluptate cumque
+        quidem consequuntur veniam, error omnis excepturi autem quo? Sint magnam et expedita magni animi sunt
+        accusantium pariatur est rem aspernatur in, ex necessitatibus accusamus quis odit sapiente numquam repellat.
+        Aliquid ipsa, velit doloremque atque itaque veritatis saepe expedita fuga explicabo optio dolores in odit vel
+        dolore. Laboriosam earum in adipisci labore nam nulla minus reprehenderit deleniti cupiditate quia, reiciendis
+        praesentium quasi perferendis provident natus aperiam inventore. Temporibus aspernatur odio dolore veritatis
+        fugit libero molestiae at commodi, eligendi dolor laborum enim sed accusamus, illo eos dignissimos maiores
+        magnam esse doloremque tempora modi, deleniti necessitatibus autem ex? Aspernatur similique libero magni.
+        Blanditiis cum aliquam impedit magni earum debitis, fugiat qui molestias provident. Nam ex labore consequuntur,
+        cum provident iure ea ipsum ipsa quibusdam repudiandae corporis.</p>
+
+
+    <h1 class="title ">Lorem ipsum dolor
+        sit.</h1>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</body>
+
+</html>
